@@ -16,6 +16,6 @@
   },
   "//": "Running it locally needs nothing installed. @vercel/blob is imported dynamically and only by the hosted storage backend, so it is optional: install it to deploy.",
   "optionalDependencies": {
-    "@vercel/blob": "^2.8.0"
+    "@vercel/blob": "^3.0.0"
   }
 }
